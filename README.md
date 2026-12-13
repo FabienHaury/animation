@@ -30,7 +30,7 @@ npm.cmd run preview
 
 ## Data
 
-The app keeps only the data files used by the interface in `public/data/`: `sets.csv`, `themes.csv`, `colors.csv`, and the pre-aggregated `color_usage_by_period.json`. The other source CSV files were removed because the app does not load or reference them.
+The original 15 CSV files are preserved in `public/data/`. On startup, the app loads `sets.csv`, `themes.csv`, `colors.csv`, and `part_categories.csv`. Larger detail files remain available without being unnecessarily loaded in the browser.
 
 Source: Rebrickable data supplied with the project.
 
